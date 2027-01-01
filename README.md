@@ -2,6 +2,8 @@
 
 Run Jiayi Weng's [365-byte pen-spinning policy](https://github.com/Trinkle23897/beating-neural-nets/tree/main/unitree) with one command, and read it in plain Python.
 
+![A simulated robot hand catches a falling pen and keeps spinning it](demo.gif)
+
 ```sh
 ./run.sh                       # 128 drops, original 365-byte policy
 ./run.sh readable.py           # the same test with the readable version
